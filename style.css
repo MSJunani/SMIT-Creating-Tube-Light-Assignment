@@ -1,0 +1,21 @@
+body {
+  background-color: black; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 500px; 
+}
+
+
+.tubelight {
+  width: 400px;
+  height: 25px;
+  background-color: white; 
+  border-radius: 20px; 
+  box-shadow:
+    0 0 10px white,
+    0 0 20px white,
+    0 0 40px white,
+    0 0 60px white; 
+  border: 2px solid rgb(180, 180, 180); 
+}
